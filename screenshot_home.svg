@@ -1,0 +1,21 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="700" fill="#07111f"/>
+  <rect x="40" y="40" width="1120" height="620" rx="24" fill="#0f172a" stroke="#4f46e5" stroke-width="2"/>
+  <rect x="80" y="90" width="420" height="60" rx="12" fill="#4f46e5"/>
+  <rect x="80" y="180" width="520" height="24" rx="12" fill="#e2e8f0"/>
+  <rect x="80" y="220" width="460" height="24" rx="12" fill="#94a3b8"/>
+  <rect x="80" y="280" width="180" height="48" rx="24" fill="#06b6d4"/>
+  <rect x="280" y="280" width="180" height="48" rx="24" fill="#1f2937" stroke="#e2e8f0"/>
+  <rect x="700" y="110" width="360" height="220" rx="24" fill="url(#grad)"/>
+  <circle cx="820" cy="220" r="80" fill="#ffffff" opacity="0.2"/>
+  <rect x="80" y="370" width="240" height="140" rx="18" fill="#172554"/>
+  <rect x="340" y="370" width="240" height="140" rx="18" fill="#172554"/>
+  <rect x="600" y="370" width="240" height="140" rx="18" fill="#172554"/>
+  <rect x="860" y="370" width="200" height="140" rx="18" fill="#172554"/>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+</svg>
